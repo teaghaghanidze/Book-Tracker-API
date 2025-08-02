@@ -1,0 +1,77 @@
+[
+    {
+        "title": "1984",
+        "author": "ჯორჯ ორუელი",
+        "release in": "1949",
+        "genre": "დისტოპიური",
+        "rate": "_/5",
+        "status": "კითხვის პროცესში",
+        "id": 1,
+        "playlist": [
+            "Dark is the Night - Soviet WW2 Song"
+        ]
+    },
+    {
+        "title": "სიამაყე და ცრურწმენა",
+        "author": "ჯეინ ოსტინი",
+        "release in": "1813",
+        "genre": "რომანი",
+        "rate": "_/5",
+        "status": "კითხვის პროცესში",
+        "id": 2,
+        "playlist": [
+            "Wicked Game - Chris Isaak",
+            "Sting - Shape of My Heart"
+        ]
+    },
+    {
+        "title": "პატარა პრინცი",
+        "author": "ანტუან დე სენტ-ეგზიუპერი",
+        "release in": "1943",
+        "genre": "საბავშვო",
+        "rate": "_/5",
+        "status": "წაკითხული",
+        "id": 3,
+        "playlist": []
+    },
+    {
+        "title": "თეთრი ღამეები",
+        "author": "ფიოდორ დოსტოევსკი",
+        "release in": " 1848",
+        "genre": "რომანი",
+        "rate": "_/5",
+        "status": "წაკითხული",
+        "id": 4,
+        "playlist": []
+    },
+    {
+        "title": "ოთარაანთ ქვრივი",
+        "author": "ილია ჭავჭავაძე",
+        "release in": "1887",
+        "genre": "რეალიზმი",
+        "rate": "5/5",
+        "status": "წაკითხული",
+        "id": 5,
+        "playlist": []
+    },
+    {
+        "title": "მგზავრის წერილები",
+        "author": "ილია ჭავჭავაძე",
+        "release in": "1871",
+        "genre": "რეალიზმი",
+        "rate": "5/5",
+        "status": "წაკითხული",
+        "id": 6,
+        "playlist": []
+    },
+    {
+        "title": "ცხოველების ფერმა",
+        "author": "ჯორჯ ორუელი",
+        "release in": "1945",
+        "genre": "დისტოპიური",
+        "rate": "_/5",
+        "status": "კითხვის პროცესში",
+        "id": 7,
+        "playlist": []
+    }
+]

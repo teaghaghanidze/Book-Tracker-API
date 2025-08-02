@@ -1,0 +1,33 @@
+[
+    {
+        "title": "1984",
+        "author": "ჯორჯ ორუელი",
+        "release in": "1949",
+        "genre": "დისტოპიური",
+        "rate": "_/5",
+        "status": "კითხვის პროცესში",
+        "id": 1,
+        "playlist": [],
+        "is favourite": false
+    },
+    {
+        "title": "ოთარაანთ ქვრივი",
+        "author": "ილია ჭავჭავაძე",
+        "release in": "1887",
+        "genre": "რეალიზმი",
+        "rate": "5/5",
+        "status": "წაკითხული",
+        "id": 5,
+        "playlist": []
+    },
+    {
+        "title": "მგზავრის წერილები",
+        "author": "ილია ჭავჭავაძე",
+        "release in": "1871",
+        "genre": "რეალიზმი",
+        "rate": "5/5",
+        "status": "წაკითხული",
+        "id": 6,
+        "playlist": []
+    }
+]
